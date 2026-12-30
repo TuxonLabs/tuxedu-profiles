@@ -12,3 +12,9 @@ A profile is a data definition, not executable code. This design allows new work
 See `PROFILE_SPEC.md` for the profile specification and `PHILOSOPHY.pdf` for the design principles behind TuxEdu Profiles.
 
 Profile TuxEdu opisują przeznaczenie stanowiska komputerowego, a nie użytkownika. Ich celem jest zapewnienie spójnego środowiska pracy w szkołach. Profile są wykorzystywane przez TuxEdu Welcome, TuxEdu Software Center, oraz w przyszłości dla TuxEdu Server oraz TuxEdu Cloud.
+
+## License
+
+Copyright © 2026 Michał Mazur (TuxonLabs). MIT License, see [LICENSE](LICENSE).
+
+The applications that the profiles install have their own licenses.
